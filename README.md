@@ -1,8 +1,10 @@
 # 已售物品优化：卖出东西不放在雷霆大包
 
-《深空当铺》的独立性能 Mod，版本 **0.1.4**，适配 Junker 更新（**1.0.1.5 / Build 27316719**）。作者：是大帅鸟。
+《深空当铺》的独立性能 Mod，版本 **0.1.5**，适配游戏（**1.0.2.2 / Build 27617545**）。作者：是大帅鸟。
 
-[Steam 创意工坊](https://steamcommunity.com/sharedfiles/filedetails/?id=3841557483) · [下载 0.1.4](https://github.com/shuainiaoda-bit/probably-stolen-sold-stock-optimizer/releases/tag/v0.1.4) · [0.1.1 完整测试报告](docs/性能检查与测试-0.1.1.md)
+游戏正式版和公开测试版（open_beta）均为 1.0.2.2。0.1.5 补充了这个版本的兼容声明，保留原有支持列表。玩法、权限和存档格式保持不变。
+
+[Steam 创意工坊](https://steamcommunity.com/sharedfiles/filedetails/?id=3841557483) · [下载 0.1.5](https://github.com/shuainiaoda-bit/probably-stolen-sold-stock-optimizer/releases/tag/v0.1.5) · [0.1.1 完整测试报告](docs/性能检查与测试-0.1.1.md)
 
 同一天连续出售大量商品时，隐藏已售仓库会反复刷新已有商品的 UI。本 Mod 跳过这些不可见的重复刷新，为已售物品建立编号索引，并减少清理时的列表复制。
 
@@ -46,7 +48,7 @@ English: Uses official ModReflect without extra reflection permissions, supporti
 
 ## 安装
 
-可以通过 Steam 创意工坊订阅，也可以在 [Release](https://github.com/shuainiaoda-bit/probably-stolen-sold-stock-optimizer/releases/tag/v0.1.4) 下载 `SoldStockOptimizer-0.1.4.zip`。解压后将 `SoldStockOptimizer` 文件夹放入游戏目录的 `Mods` 文件夹，在主菜单的 Mod 管理界面启用，按游戏原生提示启用后重启。
+可以通过 Steam 创意工坊订阅，也可以在 [Release](https://github.com/shuainiaoda-bit/probably-stolen-sold-stock-optimizer/releases/tag/v0.1.5) 下载 `SoldStockOptimizer-0.1.5.zip`。解压后将 `SoldStockOptimizer` 文件夹放入游戏目录的 `Mods` 文件夹，在主菜单的 Mod 管理界面启用，按游戏原生提示启用后重启。
 
 无前置 Mod。相同 Mod 选择一个来源启用即可。停用并重启游戏后恢复原版处理流程。
 
@@ -64,4 +66,4 @@ dotnet build .\SoldStockOptimizer.csproj -c Release -p:GameDir="C:\Apps\steam\st
 
 Sold Stock Optimizer reduces the growing transaction cost of selling many items in one day. It skips repeated UI refreshes of the hidden sold inventory, indexes sold-item lookups, and reduces list copying during native cleanup. Items needed for customer feedback remain available until native settlement completes.
 
-Supports the Probably Stolen Junker update (1.0.1.5). Download the ZIP from Releases, copy its `SoldStockOptimizer` folder into the game's `Mods` folder, enable the mod in the main menu, and restart. No prerequisite mods are required.
+Supports Probably Stolen 1.0.2.2. Download the ZIP from Releases, copy its `SoldStockOptimizer` folder into the game's `Mods` folder, enable the mod in the main menu, and restart. No prerequisite mods are required.
